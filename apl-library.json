@@ -3,7 +3,7 @@
  "package": "prepress",
  "version": "1.0.0",
  "title": "مكتبة prepress للغة APL",
- "description": "مكتبة prepress للغة APL. كلمات عربية للغة APL تلف حزمة prepress.",
+ "description": "إدارة إصدارات المشاريع بأسماء عربية: المعاينة والترقية والنشر.",
  "entry": "prepress_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
